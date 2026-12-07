@@ -1,7 +1,15 @@
 name: Diag
 on: workflow_dispatch
 jobs:
-  diag:
-    runs-on: macos-14
+  latest:
+    runs-on: macos-latest
     steps:
-      - run: echo "public macos ok"; sw_vers
+      - run: sw_vers
+  fifteen:
+    runs-on: macos-15
+    steps:
+      - run: sw_vers
+  twentysix:
+    runs-on: macos-26
+    steps:
+      - run: sw_vers
