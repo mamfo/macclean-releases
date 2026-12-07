@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
-    <title>Mamfo Clean</title>
+    <title>NEXTCLEAN</title>
     <link>https://github.com/mamfo/macclean</link>
-    <description>Atualizações do Mamfo Clean</description>
+    <description>Atualizações do NEXTCLEAN</description>
     <language>pt</language>
     <item>
-      <title>Mamfo Clean 1.0.2</title>
-      <pubDate>Mon, 07 Dec 2026 13:37:10 +0000</pubDate>
-      <sparkle:version>8</sparkle:version>
-      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <title>NEXTCLEAN 1.0.3</title>
+      <pubDate>Mon, 07 Dec 2026 13:57:03 +0000</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/mamfo/macclean-releases/releases/tag/v1.0.2</sparkle:releaseNotesLink>
-      <enclosure url="https://github.com/mamfo/macclean-releases/releases/download/v1.0.2/Mamfo-Clean-1.0.2.dmg"
-                 sparkle:edSignature="kBaFZDvgdXIlh9SpdTDJovHT0rGUnRqvVZY8bQu7HsQMYJ1J1tCooFYUGPYT9eBvE01Dey4LpmT9k7ifIE9KDg=="
-                 length="3888505"
+      <sparkle:releaseNotesLink>https://github.com/mamfo/macclean-releases/releases/tag/v1.0.3</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/mamfo/macclean-releases/releases/download/v1.0.3/NEXTCLEAN-1.0.3.dmg"
+                 sparkle:edSignature="xEXkuPk7CHrfp88bcq54XSh1gCc+CmcSKrlHyaDTTndaNYl8TOfEELwVtfimskqEIsAvgI61H0i4zRXg8rFXAA=="
+                 length="4366406"
                  type="application/octet-stream"/>
     </item>
   </channel>
