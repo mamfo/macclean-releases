@@ -7,14 +7,14 @@
     <language>pt</language>
     <item>
       <title>NextClean 1.0.4</title>
-      <pubDate>Mon, 07 Dec 2026 19:55:29 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 19:56:20 +0000</pubDate>
       <sparkle:version>13</sparkle:version>
       <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:releaseNotesLink>https://github.com/mamfo/macclean-releases/releases/tag/v1.0.4</sparkle:releaseNotesLink>
       <enclosure url="https://github.com/mamfo/macclean-releases/releases/download/v1.0.4/NextClean-1.0.4.dmg"
-                 sparkle:edSignature="aNHQBAyBVZSPFfi07V0Q9SkdMy8xpO1OEo4imNEIZNkyEbTltEr5JV6LQILq6CjD0FYb6RAuHGejdf7GQULyDQ=="
-                 length="4387206"
+                 sparkle:edSignature="uaNjOEZ7e1ofhqUs+dZ/2gn7Sp8ig6jrERSlKDvwvDYZky+QkiDpzloBqf4257iTGzUJteIismDPRbe36QyLCw=="
+                 length="4387220"
                  type="application/octet-stream"/>
     </item>
   </channel>
