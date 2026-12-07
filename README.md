@@ -1,8 +1,8 @@
-# NEXTCLEAN — Releases
+# NextClean — Releases
 
-Repositório público apenas para instalação e atualizações do **NEXTCLEAN**.
+Repositório público apenas para instalação e atualizações do **NextClean**.
 
-- **DMG mais recente:** na secção [Releases](../../releases/latest) — `NEXTCLEAN-x.y.z.dmg`
+- **DMG mais recente:** na secção [Releases](../../releases/latest) — `NextClean-x.y.z.dmg`
 - `appcast.xml`: feed usado pelo Sparkle na app (aponta para o DMG assinado)
 - Código-fonte: repositório privado
 
