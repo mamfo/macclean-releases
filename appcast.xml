@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
-    <title>Mamfo</title>
+    <title>Mamfo Clean</title>
     <link>https://github.com/mamfo/macclean</link>
-    <description>Atualizações do Mamfo</description>
+    <description>Atualizações do Mamfo Clean</description>
     <language>pt</language>
     <item>
-      <title>Mamfo 1.0.0</title>
-      <pubDate>Mon, 07 Dec 2026 09:48:10 +0000</pubDate>
-      <sparkle:version>3</sparkle:version>
-      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <title>Mamfo Clean 1.0.1</title>
+      <pubDate>Mon, 07 Dec 2026 09:58:43 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/mamfo/macclean-releases/releases/tag/v1.0.0</sparkle:releaseNotesLink>
-      <enclosure url="https://github.com/mamfo/macclean-releases/releases/download/v1.0.0/Mamfo-1.0.0.zip"
-                 sparkle:edSignature="I/Iz98PK9IRqk+kAa7Wypg80UmP6UJ+2vScewpuSC4+UeT9iEFn4QuFez0I/EW0lHyYIZm3ZtaEibhnDJ+/lCw=="
-                 length="2494607"
+      <sparkle:releaseNotesLink>https://github.com/mamfo/macclean-releases/releases/tag/v1.0.1</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/mamfo/macclean-releases/releases/download/v1.0.1/Mamfo-Clean-1.0.1.dmg"
+                 sparkle:edSignature="gIOxIYCZh5P0s+TBaw/Khb5Oy6Vj3bszQuEIjfLQx0OKr7aDzUQktxxV+2S3MnhTzbkENlBjSbRyJ4iIXrZbCg=="
+                 length="4076175"
                  type="application/octet-stream"/>
     </item>
   </channel>
