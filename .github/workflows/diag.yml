@@ -2,6 +2,6 @@ name: Diag
 on: workflow_dispatch
 jobs:
   diag:
-    runs-on: ubuntu-latest
+    runs-on: macos-14
     steps:
-      - run: echo "public ubuntu ok"
+      - run: echo "public macos ok"; sw_vers
